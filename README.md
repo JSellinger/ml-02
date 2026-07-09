@@ -1,32 +1,24 @@
-# ml-01-intro
+# ml-02-features
 
-## GEMINI Conversation: https://share.gemini.google/nvBzlbRrWHfW
-
-[![Workflow Guide](https://img.shields.io/badge/Pro--Guide-pro--analytics--02-green)](https://jacobsellinger.github.io/pro-analytics-02/workflow-b-apply-example-project/)
+[![Workflow Guide](https://img.shields.io/badge/Pro--Guide-pro--analytics--02-green)](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
 [![Python 3.14](https://img.shields.io/badge/python-3.14%2B-blue?logo=python)](./pyproject.toml)
 [![MIT](https://img.shields.io/badge/license-see%20LICENSE-yellow.svg)](./LICENSE)
 
-> Professional Python project: characterizing machine learning.
+> Professional Python project: engineering and selecting features for machine learning.
 
 ## Project Description
 
-This project focuses on learning to find good data problems in a dataset,
-and learning when machine learning (ML) might be helpful.
+This project focuses on how to prepare data for machine learning
+by engineering and selecting features.
 
-We learn to characterize:
+We learn to:
 
-- supervised (when we pick a target to predict)
-- unsupervised (no target, just exploring, e.g. clustering)
+- handle missing values and outliers
+- encode categorical variables
+- scale and transform numeric features
+- select the features most likely to help a model
 
-In this project, we pick a dataset and a target.
-
-If the target is:
-
-- a discrete category column, we know it is a classification problem
-- a continuous numeric column, we know it is a regression problem.
-
-Some numbers are actually categories, for example a rating of 1, 2, 3.
-May be better characterized as a category / discrete variable.
+Good features matter a great deal. This project helps build that intuition.
 
 ## Example Notebook + Your Notebook
 
@@ -36,7 +28,7 @@ See [docs/your-files.md] for more.
 
 Links:
 
-- [ml_01_case.ipynb](notebooks/ml_01_case.ipynb)
+- [ml_02_case.ipynb](notebooks/ml_02_case.ipynb)
 
 ## Working Files
 
@@ -52,18 +44,14 @@ You'll work with these areas:
 ## Instructions (pro-analytics-02)
 
 Follow the
-[step-by-step workflow guide](https://jacobsellinger.github.io/pro-analytics-02/workflow-b-apply-example-project/)
+[step-by-step workflow guide](https://denisecase.github.io/pro-analytics-02/workflow-b-apply-example-project/)
 to complete:
 
 1. Phase 1. **Start & Run**
 2. Phase 2. **Change Authorship**
 3. Phase 3. **Read & Understand**
 4. Phase 4. **Modify**
-5. Phase 5. **Apply** <mark>(optional for Module 1)</mark>
-
-**Completing Phases 1-4 is the goal for Module 1.**
-Phase 5 is optional in Module 1.
-If your environment is working well and you still have some time, you might try it.
+5. Phase 5. **Apply**
 
 ## Challenges
 
@@ -98,9 +86,9 @@ open a machine terminal in your `Repos` folder:
 
 ```shell
 # Replace username with YOUR GitHub username.
-git clone https://github.com/jacobsellinger/ml-01-intro
+git clone https://github.com/username/ml-02-features
 
-cd ml-01-intro
+cd ml-02-features
 code .
 ```
 
@@ -108,7 +96,7 @@ code .
 
 These are listed for convenience.
 For best results, follow the detailed instructions in
-[pro-analytics-02 guide](https://jacobsellinger.github.io/pro-analytics-02/).
+[pro-analytics-02 guide](https://denisecase.github.io/pro-analytics-02/).
 
 ```shell
 uv self update
@@ -119,7 +107,6 @@ uv sync --extra dev --extra docs --upgrade
 uvx pre-commit install
 uvx pre-commit autoupdate
 
-# git add all files and auto fix them as much as possible while working
 git add -A
 uvx pre-commit run --all-files
 # repeat if changes were made
@@ -128,14 +115,14 @@ uvx pre-commit run --all-files
 # run the example module to verify the environment (.venv/)
 uv run python -m mlstudio.app_case
 
-# run common chores: format, lint, run checks and tests...
+# run common chores
 uv run ruff format .
 uv run ruff check . --fix
 uv run python -m pyright
 uv run python -m pytest
 uv run python -m zensical build
 
-# save progress after every major change (customize the commit message)
+# save progress
 git add -A
 git commit -m "update"
 git push -u origin main
@@ -197,8 +184,7 @@ In your custom project, follow this example, but
 
 Remove unnecessary instructional comments in your custom files.
 
-These are from the example app used to test the .venv/.
-If possible, replace these to present interesting results from your custom project:
+Update figures to present interesting results from your custom project:
 
 ![Provide a Useful Caption](./docs/images/Figure_1.png)
 
