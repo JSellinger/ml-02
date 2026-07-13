@@ -220,3 +220,46 @@ max         59.600000      21.500000         231.000000  6300.000000
 2026-07-12 21:43:46 | INFO | M02 | After features:   10
 2026-07-12 21:43:46 | INFO | M02 | Intended target:  body_mass_g
 2026-07-12 21:43:46 | INFO | M02 | ========================
+2026-07-12 21:53:12 | INFO | M02 | Dropped 2 rows due to missing target values.
+2026-07-12 21:53:55 | INFO | M02 | Dropped 0 rows due to missing target values.
+2026-07-12 21:54:28 | INFO | M02 | Dropped 0 rows due to missing target values.
+2026-07-12 21:54:28 | INFO | M02 | Per-column completeness and type:
+2026-07-12 21:54:28 | INFO | M02 |   species              str        present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   island               str        present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   bill_length_mm       float64    present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   bill_depth_mm        float64    present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   flipper_length_mm    float64    present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   body_mass_g          float64    present=100.0%  missing=0
+2026-07-12 21:54:28 | INFO | M02 |   sex                  str        present= 97.4%  missing=9
+2026-07-12 21:54:28 | INFO | M02 | Numeric summary (for spread / outliers):
+2026-07-12 21:54:28 | DEBUG | M02 | 
+       bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g
+count      342.000000     342.000000         342.000000   342.000000
+mean        43.921930      17.151170         200.915205  4201.754386
+std          5.459584       1.974793          14.061714   801.954536
+min         32.100000      13.100000         172.000000  2700.000000
+25%         39.225000      15.600000         190.000000  3550.000000
+50%         44.450000      17.300000         197.000000  4050.000000
+75%         48.500000      18.700000         213.000000  4750.000000
+max         59.600000      21.500000         231.000000  6300.000000
+2026-07-12 21:56:30 | INFO | M02 | Dropped 0 rows due to missing target values.
+2026-07-12 21:56:30 | INFO | M02 | Per-column completeness and type:
+2026-07-12 21:56:30 | INFO | M02 |   species              str        present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   island               str        present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   bill_length_mm       float64    present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   bill_depth_mm        float64    present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   flipper_length_mm    float64    present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   body_mass_g          float64    present=100.0%  missing=0
+2026-07-12 21:56:30 | INFO | M02 |   sex                  str        present= 97.4%  missing=9
+2026-07-12 21:56:30 | INFO | M02 | Numeric summary (for spread / outliers):
+2026-07-12 21:56:30 | DEBUG | M02 | 
+       bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g
+count      342.000000     342.000000         342.000000   342.000000
+mean        43.921930      17.151170         200.915205  4201.754386
+std          5.459584       1.974793          14.061714   801.954536
+min         32.100000      13.100000         172.000000  2700.000000
+25%         39.225000      15.600000         190.000000  3550.000000
+50%         44.450000      17.300000         197.000000  4050.000000
+75%         48.500000      18.700000         213.000000  4750.000000
+max         59.600000      21.500000         231.000000  6300.000000
+2026-07-12 21:56:30 | INFO | M02 | Dropped an additional 9 rows due to remaining missing features (sex).
