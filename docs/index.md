@@ -23,17 +23,7 @@ to get the example projects running on your machine.
 
 ## Phase 4. Technical Modification
 
-Describe your small technical modification to the example project.
-
-Include:
-
-- What you changed
-- Why you chose that change
-- How you verified that it worked
-- What result, output, chart, metric, or behavior confirmed the change
-
-Compared with the example project,
-explain what is different and why the change matters.
+I simply added some feature engineering to drop any missing data because I cannot think of adding the perfect average or median penguin and it seemed the easiest
 
 Was it easy, or surprisingly challenging and why do you think so?
 
@@ -43,6 +33,8 @@ Describe your custom project.
 
 In Module 1, this includes choosing a dataset, identifying a target,
 and explaining what kind of ML problem it represents.
+
+I accidentally did not realize the Custom Project for Module 1 was to keep expanding on that - I accidentally did the dowjones industrial average price in a separate notebook in here. It  was a regression problem and we feature engineered holidays into it but now this makes more sense because I was like this is going to take me forever.
 
 ### Basis and Data
 
@@ -55,13 +47,15 @@ Include:
 - Why you chose it, kept it, or changed it
 - Any important limitations or assumptions
 
+I used a default seaborn set that I thought would be interesting and simple, turns out it had like no features so we had to engineer some or think of some and then well it is limited to a lot of things since it is just date and price.
+
 ### Modeling Approach
 
 Describe the problem type and approach for this project.
 
 Include:
 
-- Is this supervised or unsupervised and how do you know
+Well it was a supervised learning - I mean it has the price so I assume that is the target. I mean I know what it wants and I am training it to spot one thing. Regression is something I am familair with mathematically so I mean I knew exactly what I wanted and just had to ask Gemini for code since I knew I needed to explore the data, then make sure it was normlaized and clean then get the model
 
 ### Summary
 
