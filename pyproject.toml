@@ -26,6 +26,7 @@ dependencies = [
     "scikit-learn", # machine learning library
     "seaborn",   # statistical data visualization built on matplotlib # plotting library for static, animated, and interactive visualizations in Python
     "matplotlib",
+    "pre-commit>=4.6.0",
 ]
 
 [project.optional-dependencies]
